@@ -30,9 +30,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Deployment (Render)
+## Deployment (Streamlit Community Cloud)
 
-- Build command: `pip install -r requirements.txt`
-- Start command: `streamlit run app.py --server.port $PORT --server.address 0.0.0.0`
+Live app:
 
-Live app: add the Render URL here after deployment.
+https://manasoverflow-debug-recommendation-system-app-nb3bur.streamlit.app/
